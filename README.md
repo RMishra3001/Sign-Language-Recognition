@@ -1,17 +1,10 @@
 🤟 Sign Language Recognition using Spatiotemporal CNN + MediaPipe
-
 A real-time system that recognizes sign language gestures from video input using MediaPipe for landmark extraction and a custom Spatiotemporal Convolutional Neural Network (CNN) to learn temporal hand–body movement patterns.
 
 🎯 Project Overview
 
 This system enables communication between individuals who use sign language and those who do not.
 The user performs a sign using hand gestures, and the system recognizes it and displays the meaning on-screen in real time.
-
-✅ Goal
-
-Classify videos into 10 sign classes based on hand and body movement patterns.
-
-(You can list your 10 classes here if you want—just tell me the names.)
 
 🧠 How the Project Works (Step-by-Step)
 
